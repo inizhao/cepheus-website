@@ -4,6 +4,8 @@ import Hero from './components/Hero';
 import Services from './components/Services';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import AIAssistant from './components/AIAssistant';
+import OCRDemo from './components/OCRDemo';
 import './index.css';
 
 function App() {
@@ -13,9 +15,11 @@ function App() {
       <main>
         <Hero />
         <Services />
+        <OCRDemo />
         <Contact />
       </main>
       <Footer />
+      <AIAssistant />
     </div>
   );
 }
